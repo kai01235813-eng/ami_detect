@@ -102,7 +102,7 @@ const generateInitialData = (): HourlyData[] => {
 
 // AI 예측 알고리즘: 이벤트 발생 전 7일 패턴 학습
 const calculatePredictions = (data: HourlyData[]): HourlyData[] => {
-  return data.map((item, index) => {
+  return data.map((item) => {
     if (!item.isAfterEvent) {
       // 이벤트 발생 전: 실제값 = 예측값
       return { ...item, predicted: item.actual };
